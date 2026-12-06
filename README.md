@@ -15,7 +15,7 @@ database, and sends risky actions to a human supervisor.
 
 ## Files
 - agent.py: text agent (Gemini API)
-- live_agent.py: voice agent (Gemini Live API on Google Cloud / Vertex AI)
+- liveagent.py: voice agent (Gemini Live API on Google Cloud / Vertex AI)
 - tools.py, db.py, policy.txt: tools, database setup, company policy
 - supervisor.py: supervisor console
 - report.py: Excel report of chats

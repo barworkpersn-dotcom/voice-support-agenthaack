@@ -29,6 +29,6 @@ database, and sends risky actions to a human supervisor.
 - Text agent, tools, database and supervisor console: working
 - Voice layer: built and tested on the Gemini Live API; the final voice demo is
   pending because the Google Cloud billing account is under verification
-- Hinglish/Tanglish and noise handling: not yet verified
+- Noise handling: not yet verified
 
 All data is made up. No real customer data is used. Add your own keys; none are included.

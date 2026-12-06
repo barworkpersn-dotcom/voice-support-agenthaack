@@ -1,0 +1,5 @@
+google-genai
+sounddevice
+pandas
+openpyxl
+streamlit
